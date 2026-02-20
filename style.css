@@ -1,0 +1,19 @@
+body{
+    font-family: 'Times New Roman', Times, serif;
+    background-color: purple;
+}
+header, footer{
+    background-color: rgb(106, 228, 228);
+    color: rgb(116, 112, 108);
+    text-align: center;
+    padding: 10px;
+}
+main{
+    background-color: rgb(160, 120, 71);
+    margin: 20px;
+    padding: 10px
+}
+img{
+    width: 100%;
+    max-width: 400px;
+}
